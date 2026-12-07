@@ -1,0 +1,54 @@
+{
+  "name": "korean-id-image-verify",
+  "version": "1.0.0",
+  "description": "신분증 사진을 올리면 판독 후 진위를 확인하는 Node.js 라이브러리 | Verify Korean ID authenticity directly from an ID photo.",
+  "keywords": [
+    "korean",
+    "korea",
+    "id-verification",
+    "id-image",
+    "kyc",
+    "ekyc",
+    "신분증진위확인",
+    "신분증이미지",
+    "주민등록증진위",
+    "운전면허진위",
+    "여권진위",
+    "본인확인",
+    "apick"
+  ],
+  "license": "MIT",
+  "author": "APICK (https://apick.app)",
+  "homepage": "https://apick.app/dev_guide/identi_card_image1?utm_source=npm&utm_medium=lib&utm_campaign=korean-id-image-verify",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/lead788/korean-id-image-verify.git"
+  },
+  "bugs": {
+    "url": "https://github.com/lead788/korean-id-image-verify/issues"
+  },
+  "main": "./src/index.cjs",
+  "module": "./src/index.mjs",
+  "types": "./src/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./src/index.d.ts",
+      "import": "./src/index.mjs",
+      "require": "./src/index.cjs"
+    },
+    "./package.json": "./package.json"
+  },
+  "files": [
+    "src",
+    "README.md",
+    "LICENSE",
+    "CHANGELOG.md"
+  ],
+  "engines": {
+    "node": ">=18"
+  },
+  "scripts": {
+    "test": "node --test"
+  },
+  "sideEffects": false
+}
