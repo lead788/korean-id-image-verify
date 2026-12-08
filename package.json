@@ -1,6 +1,6 @@
 {
   "name": "korean-id-image-verify",
-  "version": "1.0.1",
+  "version": "1.0.2",
   "description": "신분증 사진을 올리면 판독 후 진위를 확인하는 Node.js 라이브러리 | Verify Korean ID authenticity directly from an ID photo.",
   "keywords": [
     "korean",
